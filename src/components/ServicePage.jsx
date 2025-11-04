@@ -21,7 +21,7 @@ const ServicePage = () => {
                 "Fast, Reliable, and Secure",
                 "Helping You Achieve Financial Freedom",
               ]}
-              typeSpeed={60}
+              typeSpeed={70}
               backSpeed={30}
               loop
             />
@@ -34,7 +34,7 @@ const ServicePage = () => {
                 "Our experienced team ensures transparent processing and flexible repayment options to match your needs.",
                 "Over 20 successful projects and 10 years of trusted financial experience.",
               ]}
-              typeSpeed={40}
+              typeSpeed={70}
               backSpeed={25}
               loop
             />
