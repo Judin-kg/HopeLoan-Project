@@ -174,11 +174,7 @@ Hope Loan began with a simple vision: to redefine how people experience borrowin
 
 Our home loan services are crafted for aspiring homeowners who want to transform dreams into reality. With competitive interest rates and flexible EMI plans, our team ensures that you can choose a plan perfectly suited to your budget. Similarly, our vehicle loans are designed for speed and convenience, helping you get behind the wheel without unnecessary delays. We’ve simplified the process so you can enjoy what matters most — the joy of ownership.
 
-For entrepreneurs and growing enterprises, Hope Loan provides business loans that help fuel expansion and innovation. From setting up infrastructure to managing working capital, our tailored financial products empower businesses to scale sustainably.
-
-Beyond lending, we focus deeply on financial education. Our experts regularly conduct workshops, webinars, and one-on-one sessions to help clients understand credit management, budgeting, and investment planning. Empowering our clients with financial knowledge ensures they make informed decisions that create lasting stability.
-
-When you choose Hope Loan, you choose trust, simplicity, and progress. Every interaction reflects our commitment to integrity and customer happiness. We aim not only to lend money but also to inspire confidence — the confidence that your dreams are achievable, your goals are valid, and your future is bright.`,
+For entrepreneurs and growing enterprises, Hope Loan provides business loans that help fuel expansion and innovation.` ,
             ]}
             typeSpeed={25}
             backSpeed={10}
