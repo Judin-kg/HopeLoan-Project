@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.testimonials-section {
+  background-color: #000;
+  color: white;
+  padding: 100px 5%;
+  min-height: 100vh;
+  text-align: center;
+  overflow: hidden;
+}
+
+.testimonials-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+}
+
+.testimonials-title span {
+  color: rgb(122, 122, 122);
+}
+
+/* .testimonial-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 40px;
+} */
+
+/* Card */
+.testimonial-card {
+  /* width: 300px;
+  min-height: 380px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease-in-out;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer; */
+
+   width: 300px;
+  min-height: 400px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+}
+
+
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+/* Image and basic info */
+/* .testimonial-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid silver;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+} */
+
+.testimonial-card h3 {
+  margin-top: 15px;
+  font-weight: 700;
+}
+
+.title {
+  color: silver;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* Short feedback always visible */
+.feedback.short {
+  color: #ccc;
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Full feedback appears on hover */
+.feedback.full {
+  color: #ccc;
+  font-size: 0.9rem;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+  margin-top: 0;
+}
+
+.testimonial-card.active .feedback.full {
+  opacity: 1;
+  max-height: 200px;
+  margin-top: 10px;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll animation visibility */
+[data-aos] {
+  opacity: 0;
+  transition-property: transform, opacity;
+}
+[data-aos].aos-animate {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonial-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonial-card {
+    width: 85%;
+  }
+}
+.testimonial-container {
+  display: flex;
+  justify-content: center;     /* center the row */
+  align-items: stretch;        /* same height */
+  gap: 30px;                   /* space between cards */
+  flex-wrap: nowrap;           /* keep all 4 cards in one row */
+  overflow-x: auto;            /* scroll horizontally if screen smaller */
+  padding-bottom: 20px;
+  scrollbar-width: none;       /* hide scrollbar (Firefox) */
+}
+
+.testimonial-container::-webkit-scrollbar {
+  display: none;               /* hide scrollbar (Chrome, Safari) */
+}
+
+
+
+
+
+.testimonial-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.25;
+  transition: transform 0.6s ease, opacity 0.4s ease;
+}
+
+/* Slight zoom & clarity on hover */
+.testimonial-card:hover .testimonial-bg {
+  transform: scale(1.1);
+  opacity: 0.4;
+}
+
+/* Content overlay */
+.testimonial-content {
+  position: relative;
+  z-index: 1;
+  padding: 25px;
+  text-align: center;
+  backdrop-filter: blur(3px);
+}
+
+/* Profile Image */
+.testimonial-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid silver;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Card hover glow */
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}

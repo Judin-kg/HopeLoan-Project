@@ -1,0 +1,116 @@
+/* .learnmore-page {
+  background: linear-gradient(to bottom right, #f9f9f9, #eaeaea);
+  padding: 60px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.learnmore-content {
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.learnmore-title {
+  font-size: 2.4rem;
+  color: #222;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.learnmore-title span {
+  color: #007bff;
+}
+
+.learnmore-desc {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+} */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+.learnmore-page {
+  background: linear-gradient(135deg, #000, #222);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  padding: 60px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.learnmore-content {
+  max-width: 1150px;
+   background: rgba(0, 0, 0, 0.7);
+  /* background: rgba(255, 255, 255, 0.08); */
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+  animation: fadeIn 1s ease-in-out;
+  text-align: justify; /* ✅ makes both sides aligned */
+}
+
+/* .learnmore-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+} */
+
+.learnmore-title{
+  color: #252525;
+  
+}
+
+.learnmore-desc,
+.learnmore-content p {
+  color: #ccc;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.learnmore-content strong {
+  color: #fff;
+}
+
+.learnmore-content em {
+  color: #ddd;
+  font-style: italic;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Add hover accent for interactivity */
+.learnmore-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+  transition: all 0.4s ease;
+}

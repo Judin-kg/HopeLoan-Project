@@ -1,0 +1,180 @@
+/* src/styles/Contact.css */
+
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.contact-page{
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* darker overlay so white text is readable */
+.contact-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 0;
+}
+
+/* Frosted glass card */
+.contact-card{
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 980px;
+  border-radius: 18px;
+  overflow: hidden;
+  padding: 32px;
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+/* header */
+.contact-header{
+  flex: 0 0 320px;
+  padding-right: 12px;
+  border-right: 1px dashed rgba(255,255,255,0.06);
+}
+.contact-header h2{
+  color: #fff;
+  margin: 0 0 8px;
+  font-size: 1.9rem;
+  letter-spacing: 0.6px;
+}
+.contact-header h2 span{ color: rgb(96, 96, 97); }
+.contact-header p{
+  color: #e6e6e6;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* form */
+.contact-form{
+  flex: 1 1 auto;
+}
+
+/* input wrapper for floating label effect */
+.input-wrap{
+  position: relative;
+  display: inline-block;
+  width: calc(50% - 10px);
+  margin: 8px 10px 18px 0;
+}
+
+.input-wrap.full{
+  width: 100%;
+  margin: 8px 0 18px 0;
+}
+
+.input-wrap input,
+.input-wrap textarea{
+  width: 100%;
+  padding: 14px 14px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #fff;
+  outline: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  resize: vertical;
+  font-size: 0.95rem;
+}
+
+/* label placed above input (floating) */
+.input-wrap .label{
+  position: absolute;
+  left: 14px;
+  top: 12px;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.85rem;
+  pointer-events: none;
+  transition: all 0.22s ease;
+}
+
+/* on input focus move label up */
+.input-wrap input:focus + .label,
+.input-wrap textarea:focus + .label,
+.input-wrap input:not(:placeholder-shown) + .label,
+.input-wrap textarea:not(:placeholder-shown) + .label {
+  transform: translateY(-26px);
+  font-size: 0.75rem;
+  color: #f8f8f6;
+}
+
+/* hover/focus animations */
+.input-wrap input:hover,
+.input-wrap textarea:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45), 0 0 12px rgba(255,204,0,0.06);
+  border-color: rgba(255,204,0,0.35);
+}
+
+.input-wrap input:focus,
+.input-wrap textarea:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.5), 0 0 18px rgba(255,204,0,0.14);
+  border-color: rgba(255,204,0,0.7);
+}
+
+/* two-column row wrap */
+.row{ display:flex; gap:10px; }
+
+/* footer (submit + contact details) */
+.form-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 20px;
+  margin-top: 6px;
+}
+
+.service-btn{
+  padding: 12px 34px;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  border: 1.5px solid rgba(255,255,255,0.14);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(6px);
+}
+.service-btn:hover{
+  background: rgba(255,204,0,0.12);
+  color: #000;
+  border-color: rgba(255,204,0,0.9);
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(255,204,0,0.12);
+}
+
+.contact-info{
+  color: #e8e8e8;
+  font-size: 0.9rem;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  text-align:right;
+}
+
+/* small screens */
+@media (max-width: 900px){
+  .contact-card { flex-direction: column; padding: 24px; }
+  .contact-header{ border-right: none; padding-right: 0; border-bottom: 1px dashed rgba(255,255,255,0.06); padding-bottom: 12px; margin-bottom: 12px; }
+  .input-wrap{ width: 100%; margin-right: 0; }
+  .form-footer { flex-direction: column; align-items: stretch; gap: 12px; text-align: left; }
+  .contact-info { text-align: left; }
+}
